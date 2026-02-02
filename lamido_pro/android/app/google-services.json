@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "100575716098",
+    "firebase_url": "https://lamido-1774d-default-rtdb.firebaseio.com",
+    "project_id": "lamido-1774d",
+    "storage_bucket": "lamido-1774d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100575716098:android:b97c8fb0f96cfd013fd81b",
+        "android_client_info": {
+          "package_name": "com.example.lamido_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW-tYCJ4owoZ6fyLJbHdMa5IHTZkFve2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:100575716098:android:73b2d048911f21223fd81b",
+        "android_client_info": {
+          "package_name": "com.murad.lamido"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDW-tYCJ4owoZ6fyLJbHdMa5IHTZkFve2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
